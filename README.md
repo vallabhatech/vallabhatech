@@ -1,9 +1,9 @@
 <p align="center">
   <img src="./assets/header.svg?v=13393df5-1" width="100%" align="top">
-  <a href="https://github.com/vallabhatech/trying"><img src="./assets/dungeon.svg?v=58460931" width="100%" align="top"></a>
-  <img src="./assets/inventory.svg?v=77083896" width="100%" align="top">
+  <a href="https://github.com/vallabhatech/trying"><img src="./assets/dungeon.svg?v=10f42676" width="100%" align="top"></a>
+  <img src="./assets/inventory.svg?v=1faed61e" width="100%" align="top">
 <!-- QUESTS:START -->
-<a href="https://github.com/vallabhatech/V.E.R.I.T.A.S"><img src="./assets/quest-1.svg?v=df060ff7" width="50%" align="top" alt="V.E.R.I.T.A.S"></a><a href="https://github.com/vallabhatech/CareSync"><img src="./assets/quest-2.svg?v=fe8691df" width="50%" align="top" alt="CareSync"></a>
+<a href="https://github.com/vallabhatech/V.E.R.I.T.A.S"><img src="./assets/quest-1.svg?v=ce1c0597" width="50%" align="top" alt="V.E.R.I.T.A.S"></a><a href="https://github.com/vallabhatech/CareSync"><img src="./assets/quest-2.svg?v=4103cb37" width="50%" align="top" alt="CareSync"></a>
 <a href="https://github.com/vallabhatech/A.U.R.A"><img src="./assets/quest-3.svg?v=a69f11df" width="50%" align="top" alt="A.U.R.A"></a><a href="https://github.com/vallabhatech/Digital-Ally"><img src="./assets/quest-4.svg?v=93beea74" width="50%" align="top" alt="Digital-Ally"></a>
 <a href="https://github.com/vallabhatech/ChainIQ"><img src="./assets/quest-5.svg?v=886d8052" width="50%" align="top" alt="ChainIQ"></a><a href="https://github.com/vallabhatech/SnakeAI"><img src="./assets/quest-6.svg?v=a5826a92" width="50%" align="top" alt="SnakeAI"></a>
 <!-- QUESTS:END -->
